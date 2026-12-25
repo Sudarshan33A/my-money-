@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">My Money</string>
+    <string name="notification_listener_label">My Money Payment Reader</string>
+    <string name="notification_listener_description">Reads payment notifications locally on your device to draft transactions for review. Never auto-marks ambiguous alerts as completed.</string>
+</resources>

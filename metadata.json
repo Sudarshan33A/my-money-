@@ -1,0 +1,6 @@
+{
+  "name": "My Money",
+  "description": "Complete payment details and transaction tracking with direction-safe SMS/notification parsing, Room persistence, search and missing-data filters, and multi-page PDF reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
